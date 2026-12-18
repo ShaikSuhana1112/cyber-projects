@@ -5,4 +5,3 @@ elif password.isalpha() or password.isdigit():
     print("Medium:Mix letters and number.")
 else:
     print("Strong: Good mix!")    
-    
